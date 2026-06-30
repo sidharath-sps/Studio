@@ -6,17 +6,74 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		CEE0C09C2FF3D03F00193776 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CEE0C07B2FF3D03F00193776 /* Assets.xcassets */; };
+		CEE0C09D2FF3D03F00193776 /* items.json in Resources */ = {isa = PBXBuildFile; fileRef = CEE0C07E2FF3D03F00193776 /* items.json */; };
+		CEE0C09E2FF3D03F00193776 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C06F2FF3D03F00193776 /* Color+Hex.swift */; };
+		CEE0C09F2FF3D03F00193776 /* String+Search.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0702FF3D03F00193776 /* String+Search.swift */; };
+		CEE0C0A02FF3D03F00193776 /* View+Modifiers.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0712FF3D03F00193776 /* View+Modifiers.swift */; };
+		CEE0C0A12FF3D03F00193776 /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0732FF3D03F00193776 /* Category.swift */; };
+		CEE0C0A22FF3D03F00193776 /* Product.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0742FF3D03F00193776 /* Product.swift */; };
+		CEE0C0A32FF3D03F00193776 /* Rating.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0752FF3D03F00193776 /* Rating.swift */; };
+		CEE0C0A42FF3D03F00193776 /* SortOption.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0762FF3D03F00193776 /* SortOption.swift */; };
+		CEE0C0A52FF3D03F00193776 /* ViewState.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0772FF3D03F00193776 /* ViewState.swift */; };
+		CEE0C0A72FF3D03F00193776 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C07C2FF3D03F00193776 /* Colors.swift */; };
+		CEE0C0A82FF3D03F00193776 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C07D2FF3D03F00193776 /* Constants.swift */; };
+		CEE0C0A92FF3D03F00193776 /* SearchEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0802FF3D03F00193776 /* SearchEngine.swift */; };
+		CEE0C0AA2FF3D03F00193776 /* SearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0812FF3D03F00193776 /* SearchViewModel.swift */; };
+		CEE0C0AB2FF3D03F00193776 /* BundleLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0832FF3D03F00193776 /* BundleLoader.swift */; };
+		CEE0C0AC2FF3D03F00193776 /* ProductRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0842FF3D03F00193776 /* ProductRepository.swift */; };
+		CEE0C0AD2FF3D03F00193776 /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0862FF3D03F00193776 /* Formatters.swift */; };
+		CEE0C0AE2FF3D03F00193776 /* ImageCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0872FF3D03F00193776 /* ImageCache.swift */; };
+		CEE0C0AF2FF3D03F00193776 /* ProductListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0892FF3D03F00193776 /* ProductListViewModel.swift */; };
+		CEE0C0B02FF3D03F00193776 /* ProductCardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C08B2FF3D03F00193776 /* ProductCardCell.swift */; };
+		CEE0C0B12FF3D03F00193776 /* CategoryChipView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C08D2FF3D03F00193776 /* CategoryChipView.swift */; };
+		CEE0C0B22FF3D03F00193776 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C08E2FF3D03F00193776 /* EmptyStateView.swift */; };
+		CEE0C0B32FF3D03F00193776 /* ErrorStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C08F2FF3D03F00193776 /* ErrorStateView.swift */; };
+		CEE0C0B52FF3D03F00193776 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0912FF3D03F00193776 /* LoadingView.swift */; };
+		CEE0C0B62FF3D03F00193776 /* PriceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0922FF3D03F00193776 /* PriceView.swift */; };
+		CEE0C0B72FF3D03F00193776 /* RatingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0932FF3D03F00193776 /* RatingView.swift */; };
+		CEE0C0B82FF3D03F00193776 /* SearchBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0942FF3D03F00193776 /* SearchBarView.swift */; };
+		CEE0C0B92FF3D03F00193776 /* StockBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0952FF3D03F00193776 /* StockBadgeView.swift */; };
+		CEE0C0BA2FF3D03F00193776 /* ProductDiscoveryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0972FF3D03F00193776 /* ProductDiscoveryView.swift */; };
+		CEE0C0BB2FF3D03F00193776 /* StudioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C09A2FF3D03F00193776 /* StudioApp.swift */; };
+		CEE0C0BC2FF3D03F00193776 /* CachedAsyncImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE0C0BD2FF3D03F00193776 /* CachedAsyncImage.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		CEE0C0132FF3C97200193776 /* Studio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Studio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CEE0C06F2FF3D03F00193776 /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
+		CEE0C0702FF3D03F00193776 /* String+Search.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+Search.swift"; sourceTree = "<group>"; };
+		CEE0C0712FF3D03F00193776 /* View+Modifiers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+Modifiers.swift"; sourceTree = "<group>"; };
+		CEE0C0732FF3D03F00193776 /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
+		CEE0C0742FF3D03F00193776 /* Product.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Product.swift; sourceTree = "<group>"; };
+		CEE0C0752FF3D03F00193776 /* Rating.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Rating.swift; sourceTree = "<group>"; };
+		CEE0C0762FF3D03F00193776 /* SortOption.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SortOption.swift; sourceTree = "<group>"; };
+		CEE0C0772FF3D03F00193776 /* ViewState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewState.swift; sourceTree = "<group>"; };
+		CEE0C07B2FF3D03F00193776 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CEE0C07C2FF3D03F00193776 /* Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
+		CEE0C07D2FF3D03F00193776 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		CEE0C07E2FF3D03F00193776 /* items.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = items.json; sourceTree = "<group>"; };
+		CEE0C0802FF3D03F00193776 /* SearchEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchEngine.swift; sourceTree = "<group>"; };
+		CEE0C0812FF3D03F00193776 /* SearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewModel.swift; sourceTree = "<group>"; };
+		CEE0C0832FF3D03F00193776 /* BundleLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BundleLoader.swift; sourceTree = "<group>"; };
+		CEE0C0842FF3D03F00193776 /* ProductRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductRepository.swift; sourceTree = "<group>"; };
+		CEE0C0862FF3D03F00193776 /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
+		CEE0C0872FF3D03F00193776 /* ImageCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageCache.swift; sourceTree = "<group>"; };
+		CEE0C0892FF3D03F00193776 /* ProductListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductListViewModel.swift; sourceTree = "<group>"; };
+		CEE0C08B2FF3D03F00193776 /* ProductCardCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCardCell.swift; sourceTree = "<group>"; };
+		CEE0C08D2FF3D03F00193776 /* CategoryChipView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryChipView.swift; sourceTree = "<group>"; };
+		CEE0C08E2FF3D03F00193776 /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		CEE0C08F2FF3D03F00193776 /* ErrorStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorStateView.swift; sourceTree = "<group>"; };
+		CEE0C0912FF3D03F00193776 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		CEE0C0922FF3D03F00193776 /* PriceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceView.swift; sourceTree = "<group>"; };
+		CEE0C0932FF3D03F00193776 /* RatingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatingView.swift; sourceTree = "<group>"; };
+		CEE0C0942FF3D03F00193776 /* SearchBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchBarView.swift; sourceTree = "<group>"; };
+		CEE0C0952FF3D03F00193776 /* StockBadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StockBadgeView.swift; sourceTree = "<group>"; };
+		CEE0C0972FF3D03F00193776 /* ProductDiscoveryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDiscoveryView.swift; sourceTree = "<group>"; };
+		CEE0C09A2FF3D03F00193776 /* StudioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioApp.swift; sourceTree = "<group>"; };
+		CEE0C0BD2FF3D03F00193776 /* CachedAsyncImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CachedAsyncImage.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		CEE0C0152FF3C97200193776 /* Studio */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Studio;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		CEE0C0102FF3C97200193776 /* Frameworks */ = {
@@ -32,7 +89,7 @@
 		CEE0C00A2FF3C97200193776 = {
 			isa = PBXGroup;
 			children = (
-				CEE0C0152FF3C97200193776 /* Studio */,
+				CEE0C09B2FF3D03F00193776 /* Studio */,
 				CEE0C0142FF3C97200193776 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +100,140 @@
 				CEE0C0132FF3C97200193776 /* Studio.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		CEE0C06E2FF3D03F00193776 /* App */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		CEE0C0722FF3D03F00193776 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				CEE0C06F2FF3D03F00193776 /* Color+Hex.swift */,
+				CEE0C0702FF3D03F00193776 /* String+Search.swift */,
+				CEE0C0712FF3D03F00193776 /* View+Modifiers.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		CEE0C0782FF3D03F00193776 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CEE0C0732FF3D03F00193776 /* Category.swift */,
+				CEE0C0742FF3D03F00193776 /* Product.swift */,
+				CEE0C0752FF3D03F00193776 /* Rating.swift */,
+				CEE0C0762FF3D03F00193776 /* SortOption.swift */,
+				CEE0C0772FF3D03F00193776 /* ViewState.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CEE0C07F2FF3D03F00193776 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				CEE0C07B2FF3D03F00193776 /* Assets.xcassets */,
+				CEE0C07C2FF3D03F00193776 /* Colors.swift */,
+				CEE0C07D2FF3D03F00193776 /* Constants.swift */,
+				CEE0C07E2FF3D03F00193776 /* items.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		CEE0C0822FF3D03F00193776 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				CEE0C0802FF3D03F00193776 /* SearchEngine.swift */,
+				CEE0C0812FF3D03F00193776 /* SearchViewModel.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		CEE0C0852FF3D03F00193776 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				CEE0C0832FF3D03F00193776 /* BundleLoader.swift */,
+				CEE0C0842FF3D03F00193776 /* ProductRepository.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CEE0C0882FF3D03F00193776 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				CEE0C0862FF3D03F00193776 /* Formatters.swift */,
+				CEE0C0872FF3D03F00193776 /* ImageCache.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		CEE0C08A2FF3D03F00193776 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				CEE0C0892FF3D03F00193776 /* ProductListViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		CEE0C08C2FF3D03F00193776 /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				CEE0C08B2FF3D03F00193776 /* ProductCardCell.swift */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+		CEE0C0962FF3D03F00193776 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				CEE0C0BD2FF3D03F00193776 /* CachedAsyncImage.swift */,
+				CEE0C08D2FF3D03F00193776 /* CategoryChipView.swift */,
+				CEE0C08E2FF3D03F00193776 /* EmptyStateView.swift */,
+				CEE0C08F2FF3D03F00193776 /* ErrorStateView.swift */,
+				CEE0C0912FF3D03F00193776 /* LoadingView.swift */,
+				CEE0C0922FF3D03F00193776 /* PriceView.swift */,
+				CEE0C0932FF3D03F00193776 /* RatingView.swift */,
+				CEE0C0942FF3D03F00193776 /* SearchBarView.swift */,
+				CEE0C0952FF3D03F00193776 /* StockBadgeView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		CEE0C0982FF3D03F00193776 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				CEE0C0972FF3D03F00193776 /* ProductDiscoveryView.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		CEE0C0992FF3D03F00193776 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CEE0C08C2FF3D03F00193776 /* Cells */,
+				CEE0C0962FF3D03F00193776 /* Components */,
+				CEE0C0982FF3D03F00193776 /* Screens */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		CEE0C09B2FF3D03F00193776 /* Studio */ = {
+			isa = PBXGroup;
+			children = (
+				CEE0C06E2FF3D03F00193776 /* App */,
+				CEE0C0722FF3D03F00193776 /* Extensions */,
+				CEE0C0782FF3D03F00193776 /* Models */,
+				CEE0C07F2FF3D03F00193776 /* Resources */,
+				CEE0C0822FF3D03F00193776 /* Search */,
+				CEE0C0852FF3D03F00193776 /* Services */,
+				CEE0C0882FF3D03F00193776 /* Utilities */,
+				CEE0C08A2FF3D03F00193776 /* ViewModels */,
+				CEE0C0992FF3D03F00193776 /* Views */,
+				CEE0C09A2FF3D03F00193776 /* StudioApp.swift */,
+			);
+			path = Studio;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +250,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				CEE0C0152FF3C97200193776 /* Studio */,
 			);
 			name = Studio;
 			packageProductDependencies = (
@@ -109,6 +297,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CEE0C09C2FF3D03F00193776 /* Assets.xcassets in Resources */,
+				CEE0C09D2FF3D03F00193776 /* items.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +309,35 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CEE0C09E2FF3D03F00193776 /* Color+Hex.swift in Sources */,
+				CEE0C09F2FF3D03F00193776 /* String+Search.swift in Sources */,
+				CEE0C0A02FF3D03F00193776 /* View+Modifiers.swift in Sources */,
+				CEE0C0A12FF3D03F00193776 /* Category.swift in Sources */,
+				CEE0C0A22FF3D03F00193776 /* Product.swift in Sources */,
+				CEE0C0A32FF3D03F00193776 /* Rating.swift in Sources */,
+				CEE0C0A42FF3D03F00193776 /* SortOption.swift in Sources */,
+				CEE0C0A52FF3D03F00193776 /* ViewState.swift in Sources */,
+				CEE0C0A72FF3D03F00193776 /* Colors.swift in Sources */,
+				CEE0C0A82FF3D03F00193776 /* Constants.swift in Sources */,
+				CEE0C0A92FF3D03F00193776 /* SearchEngine.swift in Sources */,
+				CEE0C0AA2FF3D03F00193776 /* SearchViewModel.swift in Sources */,
+				CEE0C0AB2FF3D03F00193776 /* BundleLoader.swift in Sources */,
+				CEE0C0AC2FF3D03F00193776 /* ProductRepository.swift in Sources */,
+				CEE0C0AD2FF3D03F00193776 /* Formatters.swift in Sources */,
+				CEE0C0AE2FF3D03F00193776 /* ImageCache.swift in Sources */,
+				CEE0C0AF2FF3D03F00193776 /* ProductListViewModel.swift in Sources */,
+				CEE0C0B02FF3D03F00193776 /* ProductCardCell.swift in Sources */,
+				CEE0C0B12FF3D03F00193776 /* CategoryChipView.swift in Sources */,
+				CEE0C0B22FF3D03F00193776 /* EmptyStateView.swift in Sources */,
+				CEE0C0B32FF3D03F00193776 /* ErrorStateView.swift in Sources */,
+				CEE0C0B52FF3D03F00193776 /* LoadingView.swift in Sources */,
+				CEE0C0B62FF3D03F00193776 /* PriceView.swift in Sources */,
+				CEE0C0B72FF3D03F00193776 /* RatingView.swift in Sources */,
+				CEE0C0B82FF3D03F00193776 /* SearchBarView.swift in Sources */,
+				CEE0C0B92FF3D03F00193776 /* StockBadgeView.swift in Sources */,
+				CEE0C0BA2FF3D03F00193776 /* ProductDiscoveryView.swift in Sources */,
+				CEE0C0BB2FF3D03F00193776 /* StudioApp.swift in Sources */,
+				CEE0C0BC2FF3D03F00193776 /* CachedAsyncImage.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -254,6 +473,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Studio;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -262,9 +482,8 @@
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
@@ -274,13 +493,14 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = 1;
 				XROS_DEPLOYMENT_TARGET = 26.0;
 			};
 			name = Debug;
@@ -298,6 +518,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Studio;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -306,9 +527,8 @@
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
@@ -318,13 +538,14 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = 1;
 				XROS_DEPLOYMENT_TARGET = 26.0;
 			};
 			name = Release;
